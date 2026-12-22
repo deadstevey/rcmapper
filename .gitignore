@@ -1,0 +1,7 @@
+# PyInstaller output. The exe is published on the Releases page instead.
+build/
+dist/
+
+# Python cache
+__pycache__/
+*.pyc
