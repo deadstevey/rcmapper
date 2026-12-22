@@ -10,12 +10,14 @@ Supports Radiomaster Boxer, FrSky Taranis, Jumper T-Pro, X-Lite, and any OpenTX 
 
 **1. Install the ViGEm Bus driver** (one-time, no reboot needed)
 https://github.com/nefarius/ViGEmBus/releases/latest
-→ Download and run `ViGEmBus_Setup_x64.exe`
+→ Download and run `ViGEmBus_1.22.0_x64_x86_arm64.exe`
 
-**2. Run `RCMapper.exe`**
+**2. Plug in your controller**
+Connect it by USB as a joystick before you open the app.
+
+**3. Download and run `RCMapper.exe`**
+Get it from the [latest release](https://github.com/deadstevey/rcmapper/releases/latest).
 If Windows shows a SmartScreen warning, click More info → Run anyway.
-
-**3. Plug in your controller**
 The app detects known radios automatically. If yours isn't found, click ↺ Scan.
 
 **4. Set up, map, and go**
